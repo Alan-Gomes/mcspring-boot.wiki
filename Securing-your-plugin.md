@@ -4,7 +4,7 @@ Creating authorization/permission checking code is really boring, to make it eas
 annotation, which allows you to define rules to prevent some method to be ran by some players.
 
 The annotation expects a expression in [Spring Expression Language (SpEL)](https://docs.spring.io/spring/docs/3.0.x/reference/expressions.html#expressions-language-ref)
-which will be evaluated over the player in the current [context](#context). If the expression evaluates to `false` or there's
+which will be evaluated over the player in the current [context](https://github.com/Alan-Gomes/mcspring-boot/wiki/Understanding-contexts). If the expression evaluates to `false` or there's
 no player in the context, the method will automatically throw a `PermissionDeniedException` and `PlayerNotFoundException`, respectively.
 
 Example:
