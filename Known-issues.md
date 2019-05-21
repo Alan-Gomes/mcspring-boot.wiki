@@ -19,3 +19,19 @@ The Spigot/Bukkit server already define the logger configuration, so you cannot 
 #### Multiple plugins using spring
 
 Currently this is not supported due to the fact that Spring cannot be runned with multiple instances.
+
+#### Using flyway
+
+Spring out of the box support for Flyway does not work with the JavaPlugin class loader, but it can be fixed by configuring it manually:
+
+```java
+@Bean
+@Primary
+public Flyway flyway(ResourceLoader resourceLoader, DataSource dataSource) {
+    Flyway flyway = new Flyway(resourceLoader.getClassLoader());
+    flyway.setDataSource(dataSource);
+    flyway.setLocations("classpath:sql");
+    flyway.migrate();
+    return flyway;
+}
+```
