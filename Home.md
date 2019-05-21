@@ -14,4 +14,4 @@
 - Easier Bukkit main thread synchronization via `@Synchronize`
 - Support Spring scheduler on the bukkit main thread (`@Scheduled`)
 
-[Click here](https://github.com/Alan-Gomes/mcspring-boot/wiki/Getting-started) to get started now!
+[Click here](https://github.com/Alan-Gomes/mcspring-boot/wiki/Getting-started) to get started now or look in the sidebar for more information.
