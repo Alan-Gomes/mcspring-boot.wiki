@@ -7,4 +7,5 @@
   - [Synchronization](https://github.com/Alan-Gomes/mcspring-boot/wiki/Synchronization)
   - [Scheduling](https://github.com/Alan-Gomes/mcspring-boot/wiki/Scheduling)
 - [Understanding contexts](https://github.com/Alan-Gomes/mcspring-boot/wiki/Understanding-contexts)
+- [Known issues](https://github.com/Alan-Gomes/mcspring-boot/wiki/Known-issues)
 - [Testing](https://github.com/Alan-Gomes/mcspring-boot/wiki/Testing)
