@@ -1,4 +1,4 @@
-Since Spring was not designed for being a plugin, there are some observations before using it:
+Since Spring was not designed to be a plugin, there are some observations before using it:
 
 #### Importing `application.properties` ([issue #5](https://github.com/Alan-Gomes/mcspring-boot/issues/5#issuecomment-491657284))
 
