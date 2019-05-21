@@ -1,1 +1,17 @@
-Welcome to the mcspring-boot wiki!
+# Spring Boot Spigot Starter
+
+> A Spring boot starter for Bukkit/Spigot/PaperSpigot plugins
+
+## Features
+
+- Easy setup
+- Full [Picocli](http://picocli.info/) `@Command` support (thanks to [picocli-spring-boot-starter](https://github.com/kakawait/picocli-spring-boot-starter)) 
+- Secure calls with `@Authorize`
+- Automatic `Listener` registration
+- Session system
+- Designed for testability
+- Full Spring's dependency injection support
+- Easier Bukkit main thread synchronization via `@Synchronize`
+- Support Spring scheduler on the bukkit main thread (`@Scheduled`)
+
+[Click here](https://github.com/Alan-Gomes/mcspring-boot/wiki/Getting-started) to get started now!
