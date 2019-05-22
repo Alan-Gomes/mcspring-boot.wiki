@@ -36,12 +36,3 @@ rules or to display in the log.
 
 **Note**: All commands and events are automatically intercepted to set the player in the context, the `runWithSender` method exists
 just to handle special cases.
-
-## Sessions
- 
- Using the power of contexts, we introduce the concept of *sessions*: a per user key-value storage, which
- allows you to work using the same idea of web session. Each session lives during the player time on the server, and is
- cleared after logout.
- 
-The usage is pretty simple, you just need to inject a `SessionService` and done. All methods are based in a map, which
-is bound to the player context, this means that the user session will be automatically managed, no worries.
