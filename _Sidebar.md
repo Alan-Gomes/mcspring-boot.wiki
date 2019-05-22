@@ -6,6 +6,8 @@
   - [Authorization](https://github.com/Alan-Gomes/mcspring-boot/wiki/Securing-your-plugin)
   - [Synchronization](https://github.com/Alan-Gomes/mcspring-boot/wiki/Synchronization)
   - [Scheduling](https://github.com/Alan-Gomes/mcspring-boot/wiki/Scheduling)
-- [Understanding contexts](https://github.com/Alan-Gomes/mcspring-boot/wiki/Understanding-contexts)
+- Context
+  - [Concept](https://github.com/Alan-Gomes/mcspring-boot/wiki/Understanding-contexts)
+  - [Sessions](https://github.com/Alan-Gomes/mcspring-boot/wiki/Sessions)
 - [Known issues](https://github.com/Alan-Gomes/mcspring-boot/wiki/Known-issues)
 - [Testing](https://github.com/Alan-Gomes/mcspring-boot/wiki/Testing)
