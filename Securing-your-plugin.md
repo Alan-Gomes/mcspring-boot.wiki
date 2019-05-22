@@ -1,7 +1,7 @@
 > "I love writing authentication and authorization code." ~ No Developer Ever.
 
 Creating authorization/permission checking code is really boring, to make it easier, this starter implements the `@Authorize`
-annotation, which allows you to define rules to prevent some method to be ran by some players.
+annotation, which allows you to define rules to prevent some method to be ran by some players. This annotation can be placed in a method or in a class (applying the rule for all methods inside it).
 
 The annotation expects a expression in [Spring Expression Language (SpEL)](https://docs.spring.io/spring/docs/3.0.x/reference/expressions.html#expressions-language-ref)
 which will be evaluated over the player in the current [context](https://github.com/Alan-Gomes/mcspring-boot/wiki/Understanding-contexts). If the expression evaluates to `false` or there's
@@ -15,6 +15,21 @@ public void doSomething() {
     
 }
 ```
+
+### Creating custom authorization annotations
+
+If you have repeated rules across your plugin, you can centralize the expression in a meta-annotation, this allows you to easily modify and make it less verbose. Example:
+
+```java
+@Target({ElementType.METHOD, ElementType.TYPE})
+@Retention(RetentionPolicy.RUNTIME)
+@Authorize("hasPermission('admin')")
+public @interface AdminOnly {
+
+}
+```
+
+After that, every method annotated with `@AdminOnly` will also run the expression as if annotated directly with `@Authorize`.
 
 **WARNING**: Due to a limitation in the [Picocli](http://picocli.info/) reflection implementation, the use of `@Authorize`
  as well as `@Synchronize` and `@Audit` is not supported on command classes, it is highly recommended to make use of these 
