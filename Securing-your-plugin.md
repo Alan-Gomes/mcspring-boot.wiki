@@ -12,7 +12,33 @@ Example:
 ```java
 @Authorize("hasPermission('myplugin.dosomething') or getHealth() > 10")
 public void doSomething() {
-    
+
+}
+```
+
+### Acessing method parameters
+
+With the `@Authorize` annotation you can also create rules based in the method arguments, just using the # identifier followed by *arg0*, *arg1*, etc.
+
+Example:
+
+```java
+@Authorize("hasPermission('myplugin.buy.' + #arg0)")
+public void buy(String itemName) {
+
+}
+```
+
+### Acessing the [session](https://github.com/Alan-Gomes/mcspring-boot/wiki/Sessions)
+
+Another functionality provided by this annotation is to create rules based in the player session, acessing it's properties a verifying the values, to do that, you should use the `#session` variable and treat it like a map.
+
+Example:
+
+```java
+@Authorize("#session['myplugin.loggedin'] == true")
+public void changePassword(String newPassword) {
+
 }
 ```
 
