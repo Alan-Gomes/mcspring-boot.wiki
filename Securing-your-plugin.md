@@ -31,7 +31,7 @@ public void buy(String itemName) {
 
 ### Acessing the [session](https://github.com/Alan-Gomes/mcspring-boot/wiki/Sessions)
 
-Another functionality provided by this annotation is to create rules based in the player session, acessing it's properties a verifying the values, to do that, you should use the `#session` variable and treat it like a map.
+Another functionality provided by this annotation is to create rules based in the player session, acessing it's properties and verifying it's values, to do that, you should use the `#session` variable and treat it like a map.
 
 Example:
 
