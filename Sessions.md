@@ -18,3 +18,5 @@ public boolean isAuthenticated() {
     return (boolean) sessionService.current().get("authenticated");
 }
 ```
+
+The above methods will operate only with the current player on context, being totally isolated and providing security to your plugin.
