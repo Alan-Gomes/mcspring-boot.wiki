@@ -9,5 +9,6 @@
 - Context
   - [Concept](https://github.com/Alan-Gomes/mcspring-boot/wiki/Understanding-contexts)
   - [Sessions](https://github.com/Alan-Gomes/mcspring-boot/wiki/Sessions)
+  - [Sender scope](https://github.com/Alan-Gomes/mcspring-boot/wiki/Using-the-sender-scope)
 - [Known issues](https://github.com/Alan-Gomes/mcspring-boot/wiki/Known-issues)
 - [Testing](https://github.com/Alan-Gomes/mcspring-boot/wiki/Testing)
