@@ -2,6 +2,7 @@
 - Commands
   - [Basic commands](https://github.com/Alan-Gomes/mcspring-boot/wiki/Creating-a-basic-command)
   - [Subcommands](https://github.com/Alan-Gomes/mcspring-boot/wiki/Working-with-subcommands)
+  - [Autocompletion](https://github.com/Alan-Gomes/mcspring-boot/wiki/Autocompletion)
 - Utilities
   - [Authorization](https://github.com/Alan-Gomes/mcspring-boot/wiki/Securing-your-plugin)
   - [Synchronization](https://github.com/Alan-Gomes/mcspring-boot/wiki/Synchronization)
