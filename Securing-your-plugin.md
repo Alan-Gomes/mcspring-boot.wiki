@@ -79,4 +79,4 @@ public @interface HasPermission {
 }
 ```
 
-The `@HasPermission` annotation accepts an array of permissions that will be checked over the current sender in the context, if the sender don't have any of those, the method will not be allowed to be called.
+The `@HasPermission` annotation accepts an array of permissions that will be checked over the current sender in the context, if the sender don't have any of those, the method call will not be allowed.
