@@ -35,3 +35,27 @@ public Flyway flyway(ResourceLoader resourceLoader, DataSource dataSource) {
     return flyway;
 }
 ```
+
+#### General `ClassNotFound` exceptions ([issue #12](https://github.com/Alan-Gomes/mcspring-boot/issues/12#issuecomment-497905640))
+
+Using some spring starters and/or libs may lead to `ClassNotFoundException`, this is generally caused by some poorly implemented class loader scanning, to workaround this issue, you can override the thread class loader (which is widely used by spring by default):
+```java
+public class TestPlugin extends JavaPlugin {
+
+    private ClassLoader defaultClassLoader;
+
+    @Override
+    public void onEnable() {
+        defaultClassLoader = Thread.currentThread().getContextClassLoader();
+        Thread.currentThread().setContextClassLoader(getClassLoader());
+        // init code
+    }
+
+    @Override
+    public void onDisable() {
+        // disable code
+        Thread.currentThread().setContextClassLoader(defaultClassLoader);
+    }
+
+}
+```
