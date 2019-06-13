@@ -56,7 +56,3 @@ public @interface AdminOnly {
 ```
 
 After that, every method annotated with `@AdminOnly` will also run the expression as if annotated directly with `@Authorize`.
-
-**WARNING**: Due to a limitation in the [Picocli](http://picocli.info/) reflection implementation, the use of `@Authorize`
- as well as `@Synchronize` and `@Audit` is not supported on command classes, it is highly recommended to make use of these 
- features in a separate class, for example: a service.
