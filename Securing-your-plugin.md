@@ -52,7 +52,31 @@ If you have repeated rules across your plugin, you can centralize the expression
 @Authorize("hasPermission('admin')")
 public @interface AdminOnly {
 
+   @AliasFor(annotation = Authorize.class, attribute = "message")
+   String message() default "";
+
 }
 ```
 
-After that, every method annotated with `@AdminOnly` will also run the expression as if annotated directly with `@Authorize`.
+After that, every method annotated with `@AdminOnly` will also run the expression as if annotated directly with `@Authorize` and will also support a custom message if necessary.
+
+#### Adding more parameters
+
+The `@Authorize` annotation accepts a `params` array which will be available in the expression context, using it you can extend even more by adding custom parameters, let's look into an already available example:
+
+```java
+@Target({ElementType.METHOD, ElementType.TYPE})
+@Retention(RetentionPolicy.RUNTIME)
+@Authorize("#params.?[!#root.hasPermission(#this)].length == 0")
+public @interface HasPermission {
+
+    @AliasFor(annotation = Authorize.class, attribute = "params")
+    String[] value();
+
+    @AliasFor(annotation = Authorize.class, attribute = "message")
+    String message() default "";
+
+}
+```
+
+The `@HasPermission` annotation accepts an array of permissions that will be checked over the current sender in the context, if the sender don't have any of those, the method will not be allowed to be called.
