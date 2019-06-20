@@ -4,7 +4,7 @@ The first step is to add the Spring boot starter to your project
 <dependency>
   <groupId>dev.alangomes</groupId>
   <artifactId>spigot-spring-boot-starter</artifactId>
-  <version>0.20.0</version>
+  <version>0.20.3</version>
 </dependency>
 ```
 
