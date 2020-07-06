@@ -4,7 +4,7 @@ The first step is to add the Spring boot starter to your project
 <dependency>
   <groupId>dev.alangomes</groupId>
   <artifactId>spigot-spring-boot-starter</artifactId>
-  <version>0.20.3</version>
+  <version>0.20.6</version>
 </dependency>
 ```
 
@@ -17,7 +17,7 @@ public class Application {
 }
 ```
 
-Then create the plugin main class using the standard spring initialization, just adding the `SpringSpigotInitializer` initializer.  
+Then create the plugin main class using the `SpringSpigotBootstrapper` helper.  
 
 <a name="initialization"></a> 
 ```java
@@ -28,10 +28,7 @@ public class ExamplePlugin extends JavaPlugin {
     @Override
     public void onEnable() {
         saveDefaultConfig();
-        ResourceLoader loader = new DefaultResourceLoader(getClassLoader());
-        SpringApplication application = new SpringApplication(loader, Application.class);
-        application.addInitializers(new SpringSpigotInitializer(this));
-        context = application.run();
+        context = SpringSpigotBootstrapper.initialize(this, Application.class);
     }
 
     @Override
